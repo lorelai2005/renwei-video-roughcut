@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+
+# 运行数据与产物：绝不入仓
+data/
+out/
+outputs/
+tmp/
+artifacts/
+backups/
+*.log
+*.tar.gz
+*.tgz
+
+# skill：本机探测结果与可重生成的派生数据
+**/setup/detected.json
+**/subtitle-spec-v3-source/extract/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.db
+*.sqlite
+
+# 密钥与凭据
+.env
+.env.*
+!.env.example
+cookies*
+*.pem
+*.key
+auth*.json
+
+# 系统
+.DS_Store
+Thumbs.db

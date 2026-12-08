@@ -1,0 +1,76 @@
+{
+  "_comment": "模式 C 人流火爆卡 · 5 行贴片样式预设（1080x1920 基准）。数值来自参考片实测，改这里就是改全流程。",
+  "canvas": {"width": 1080, "height": 1920},
+  "center_x": 544,
+  "slots": [
+    {
+      "key": "brand",
+      "label": "① 品牌/场子",
+      "font_px": 110,
+      "ink_h": 104,
+      "y": 134,
+      "fill": "#FFFFFF",
+      "stroke": {"color": "#E6422B", "width_px": 10},
+      "glow": {"color": "#FFD530", "blur": 11},
+      "shadow": {"color": "#602220", "alpha": 195, "offset": [4, 12], "blur": 9},
+      "max_width_pct": 0.82
+    },
+    {
+      "key": "event",
+      "label": "② 活动名",
+      "font_px": 84,
+      "ink_h": 80,
+      "y": 292,
+      "fill": "#FAA808",
+      "stroke": {"color": "#C47806", "width_px": 3},
+      "glow": null,
+      "shadow": {"color": "#26201A", "alpha": 155, "offset": [4, 10], "blur": 10},
+      "max_width_pct": 0.82
+    },
+    {
+      "key": "when",
+      "label": "③ 时间/地点/状态",
+      "font_px": 85,
+      "ink_h": 81,
+      "y": 403,
+      "fill": "#FAA808",
+      "stroke": {"color": "#C47806", "width_px": 3},
+      "glow": null,
+      "shadow": {"color": "#26201A", "alpha": 155, "offset": [4, 10], "blur": 10},
+      "max_width_pct": 0.82
+    },
+    {
+      "key": "price",
+      "label": "④ 利益点/价格（视觉最重）",
+      "font_px": 118,
+      "ink_h": 112,
+      "y": 1340,
+      "fill": null,
+      "gradient": ["#FFFFFF", "#FFECAA"],
+      "stroke": {"color": "#000000", "width_px": 9},
+      "glow": null,
+      "shadow": {"color": "#000000", "alpha": 150, "offset": [8, 16], "blur": 15},
+      "max_width_pct": 0.82
+    },
+    {
+      "key": "scarcity",
+      "label": "⑤ 稀缺/限定",
+      "font_px": 95,
+      "ink_h": 90,
+      "y": 1488,
+      "fill": "#FAA808",
+      "stroke": {"color": "#B46806", "width_px": 3},
+      "glow": null,
+      "shadow": {"color": "#26201A", "alpha": 165, "offset": [4, 11], "blur": 11},
+      "max_width_pct": 0.82
+    }
+  ],
+  "safe_area": {
+    "right_max_pct": 0.82,
+    "bottom_max_pct": 0.88,
+    "top_min_pct": 0.06
+  },
+  "font_file_windows": "C:/Windows/Fonts/NotoSansSC-VF.ttf",
+  "font_weight": "Black",
+  "font_note": "参考片为窄体粗黑；本机用 Noto Sans SC Black 近似（宽约 +4%）。剪映里对应「阿里巴巴普惠体 Heavy / 抖音美好体」。"
+}
